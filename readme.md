@@ -40,7 +40,7 @@ O sistema aplica **herança**, **polimorfismo** e **composição**:
 1. Certifique-se de ter o **Python 3** instalado.
 2. Clone o repositório e acesse a pasta do projeto:
    ```bash
-   git clone [https://github.com/BitBender-3/property-rmi.git](https://github.com/BitBender-3/property-rmi.git)
+   git clone [https://github.com/BitBender-3/property-R.M-project.git](https://github.com/BitBender-3/property-R.M-project.git)
    cd property-rmi
    ```
 3. Execute o programa no terminal:
